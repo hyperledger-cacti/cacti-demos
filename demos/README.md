@@ -22,11 +22,12 @@ Cases 1-4 use the `OracleTestContract` from [utils/test-ledgers](../utils/test-l
 
 Secure Asset Transfer Protocol: the gateway pair burns the asset on the source chain and mints a representation on the destination chain.
 
-| Case | Asset                            | Topology | README                          |
-| ---- | -------------------------------- | -------- | ------------------------------- |
-| 1    | Fungible (ERC20)                 | 2 chains | [case_1](satp/case_1/README.md) |
-| 2    | Non-fungible (ERC721)            | 2 chains | [case_2](satp/case_2/README.md) |
-| 3    | Fungible, 3 sequential transfers | 3 chains | [case_3](satp/case_3/README.md) |
+| Case            | Asset                             | Topology | README                                |
+| --------------- | --------------------------------- | -------- | ------------------------------------- |
+| 1               | Fungible (ERC20)                  | 2 chains | [case_1](satp/case_1/README.md)       |
+| 2               | Non-fungible (ERC721)             | 2 chains | [case_2](satp/case_2/README.md)       |
+| 3               | Fungible, 3 sequential transfers  | 3 chains | [case_3](satp/case_3/README.md)       |
+| CCIP (Proposed) | Fungible over Chainlink CCIP lane | 2 chains | [ccip_lane](satp/ccip_lane/README.md) |
 
 All SATP cases can be run via `make run-satp-case-<N>`.
 
